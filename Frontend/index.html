@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Processing App</title>
+
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>Media Processing App</h2>
+
+        <input 
+            type="text" 
+            id="url" 
+            placeholder="Enter Video URL"
+        >
+
+        <select id="operation">
+            <option value="thumbnail">Thumbnail</option>
+            <option value="compress">Compress Video</option>
+            <option value="audio">Extract Audio</option>
+        </select>
+
+        <button onclick="processMedia()">Process</button>
+
+        <div id="result"></div>
+
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
